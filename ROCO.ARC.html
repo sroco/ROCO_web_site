@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header><br><br><br><br><br>
+    <a href="https://www.google.com/?hl=es">
+  <img src="Captura_de_pantalla_2025-08-05_203914-removebg-preview.png" alt="HTML tutorial">
+</a>
+    <h2>ARCHITECTURE</h2> <br><br><br><br>
+
+    <nav>
+      
+      <a href="#">HOME</a>
+      <a href="#">PROJECTS</a>
+      <a href="#">PORTFOLIO</a>
+      <a href="#">ABOUT US</a>'
+    </nav><br><br>
+
+    <style>
+.button {
+  display: inline-block;
+  border-radius: 4px;
+  background-color: #f4511e;
+  border: none;
+  color: #FFFFFF;
+  text-align: center;
+  font-size: 28px;
+  padding: 20px;
+  width: 200px;
+  transition: all 0.5s;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.button span {
+  cursor: pointer;
+  display: inline-block;
+  position: relative;
+  transition: 0.5s;
+}
+
+.button span:after {
+  content: '\00bb';
+  position: absolute;
+  opacity: 0;
+  top: 0;
+  right: -20px;
+  transition: 0.5s;
+}
+
+.button:hover span {
+  padding-right: 25px;
+}
+
+.button:hover span:after {
+  opacity: 1;
+  right: 0;
+}
+
+
+
+  </header>
+
+  <main>
+    <section>
+      <h2>About This Site</h2>
+      <p>This is a simple website made using HTML, CSS, and JavaScript.</p>
+      <button onclick="showMessage()">Click Me</button>
+      <p id="message"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 My Website</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
